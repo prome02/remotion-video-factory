@@ -1,0 +1,48 @@
+{
+  "title": "OpenClaw AI 課程自動化生產",
+  "scenes": [
+    {
+      "type": "title",
+      "content": {
+        "title": "Remotion 自動化實踐",
+        "subtitle": "從腳本到影片的 AI 流程"
+      },
+      "script": "歡迎來到本課程，今天我們將學習如何利用 OpenClaw v1.2.3 實現自動化影片生產。"
+    },
+    {
+      "type": "section",
+      "content": {
+        "title": "核心架構",
+        "description": "系統如何運作"
+      },
+      "script": "首先，讓我們看看系統的核心架構。"
+    },
+    {
+      "type": "bullet-points",
+      "content": {
+        "items": [
+          "腳本解析",
+          "語音合成",
+          "自動渲染"
+        ]
+      },
+      "script": "這個流程包含三個重點：腳本解析、語音合成與自動渲染。"
+    },
+    {
+      "type": "code-editor",
+      "content": {
+        "language": "typescript",
+        "code": "const generator = new StoryboardGenerator();\nawait generator.run();"
+      },
+      "script": "程式碼實作非常簡單，只需兩行。在 2026 年這將是標配。"
+    },
+    {
+      "type": "cta",
+      "content": {
+        "text": "訂閱我們的頻道",
+        "url": "https://ohya.co"
+      },
+      "script": "如果你喜歡這個教學，請記得訂閱我們的頻道，謝謝大家！"
+    }
+  ]
+}

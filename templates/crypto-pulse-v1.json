@@ -1,0 +1,42 @@
+{
+  "title": "Crypto Pulse Alert - BTC Golden Pit",
+  "symbol": "BTCUSDT",
+  "signalType": "GOLDEN PIT",
+  "price": 42500.5,
+  "rsi": 28.5,
+  "sentiment": -0.75,
+  "timestamp": "2026-03-03T09:15:00Z",
+  "history": [
+    {"timestamp": 1709450000000, "open": 44000, "high": 44100, "low": 43900, "close": 44050, "rsi": 45},
+    {"timestamp": 1709451800000, "open": 44050, "high": 44200, "low": 43500, "close": 43600, "rsi": 38},
+    {"timestamp": 1709453600000, "open": 43600, "high": 43700, "low": 42000, "close": 42500, "rsi": 28.5}
+  ],
+  "scenes": [
+    {
+      "type": "INTRO",
+      "script": "加密貨幣脈搏警報！比特幣出現黃金坑訊號。",
+      "content": {
+        "title": "CRYPTO PULSE ALERT",
+        "subtitle": "BTCUSDT - GOLDEN PIT"
+      }
+    },
+    {
+      "type": "CHART",
+      "script": "觀察過去一百根 K 線，價格雖然創新低，但 RSI 指標已經開始底背離，這是一個強烈的反轉訊號。",
+      "content": {
+        "chartType": "K-LINE",
+        "showRsi": true,
+        "annotation": "RSI Divergence"
+      }
+    },
+    {
+      "type": "DASHBOARD",
+      "script": "目前市場情緒得分低於負零點六，處於極度恐懼狀態。相對強弱指標 RSI 僅為二十八點五，進入超賣區。",
+      "content": {
+        "sentimentScore": -0.75,
+        "rsiValue": 28.5,
+        "recommendation": "STRONG BUY"
+      }
+    }
+  ]
+}
